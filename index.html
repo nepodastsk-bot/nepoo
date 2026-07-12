@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nepo Das</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <img src="assets/logo.png" alt="Nepo Das logo" onerror="this.style.display='none'" />
+      <span>Nepo Das</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="profile-section">
+      <img class="profile-photo" src="assets/profile.jpg" alt="Portrait of Nepo Das" onerror="this.classList.add('img-fallback')" />
+      <div class="profile-text">
+        <h1>Hi, I'm Nepo Das</h1>
+        <p>Welcome to my personal space on the web. Take a look around at my work and get in touch if you'd like to connect.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="assets/gallery1.jpg" alt="Gallery photo 1" onerror="this.classList.add('img-fallback')" />
+        <img src="assets/gallery2.jpg" alt="Gallery photo 2" onerror="this.classList.add('img-fallback')" />
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <h2>Get in Touch</h2>
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Your name" required />
+        <input type="email" name="email" placeholder="Your email" required />
+        <textarea name="message" placeholder="Your message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p id="form-status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Nepo Das. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
